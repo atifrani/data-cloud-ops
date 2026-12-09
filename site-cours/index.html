@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--HEAD-->
+<title>Cours Data & Cloud</title>
+<meta name="description" content="Les cours d'Axel Tifrani sur le DevOps, l'architecture data, Snowflake, le cloud AWS et le MLOps, en version interactive.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!--/HEAD-->
+</head>
+<body>
+<!--BODY-->
+<header class="topbar">
+  <a class="logo" href="#accueil"><span class="logo-mark">☕</span><span>Cours Data &amp; Cloud</span></a>
+  <nav class="saisons" id="topnav" aria-label="Cours"></nav>
+  <button class="search-btn" id="search-open" type="button" aria-label="Rechercher dans les cours">
+    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span class="search-label">Rechercher</span><kbd>Ctrl K</kbd>
+  </button>
+</header>
+
+<div id="app"><p class="loading">Chargement des cours…</p></div>
+
+<div class="modal" id="search" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-label="Recherche">
+    <input id="search-input" type="search" placeholder="Chercher une notion : commit, COPY INTO, médaillon…" autocomplete="off">
+    <ul id="search-results"></ul>
+    <p class="modal-hint">Entrée pour ouvrir · Échap pour fermer</p>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+
+<script src="vendor/marked.min.js"></script>
+<script src="vendor/highlight.min.js"></script>
+<script src="contenu.js"></script>
+<script src="app.js"></script>
+<!--/BODY-->
+</body>
+</html>

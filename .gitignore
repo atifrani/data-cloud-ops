@@ -1,0 +1,4 @@
+# Guides enseignant : à garder hors du dépôt public
+enseignant/
+__pycache__/
+.DS_Store

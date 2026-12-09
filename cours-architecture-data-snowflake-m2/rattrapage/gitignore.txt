@@ -1,0 +1,18 @@
+# Bases de données DuckDB (générées, on ne les versionne pas)
+*.duckdb
+*.duckdb.wal
+
+# Environnements Python
+stenv/
+.venv/
+__pycache__/
+
+# Secrets : JAMAIS dans Git
+.streamlit/secrets.toml
+*.p8
+*.pem
+
+# Fichiers générés par dbt (chapitre 6)
+target/
+logs/
+dbt_packages/
