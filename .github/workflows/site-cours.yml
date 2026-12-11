@@ -1,5 +1,6 @@
 # Publie le site interactif des cours sur GitHub Pages à chaque push sur main.
-# Activez-le une fois : Settings > Pages > Source : « GitHub Actions ».
+# PAGES_ENABLEMENT_TOKEN (PAT avec les droits Pages) permet l'activation automatique.
+# Sinon, activez Pages une fois dans Settings > Pages > Source : « GitHub Actions ».
 name: Site des cours
 
 on:
@@ -30,6 +31,9 @@ jobs:
       - name: Construire le contenu à partir des fichiers Markdown
         run: python3 site-cours/build.py
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+          token: ${{ secrets.PAGES_ENABLEMENT_TOKEN || github.token }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site-cours
