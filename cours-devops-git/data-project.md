@@ -57,7 +57,7 @@ Le jeu de données est disponible ici:
 * 5 : Ingestion/transformation couche Gold
 * 6 : Dashboard Streamlit
 
-Le projet doit être réalisé en binôme, avec une répartition équitable des tâches. Les livrables identiques entre groupes seront considérés comme du plagiat et sanctionnés en conséquence.
+Le projet doit être réalisé en équipe de 4 (les équipes du cours), avec une répartition équitable des tâches. Les livrables identiques entre groupes seront considérés comme du plagiat et sanctionnés en conséquence.
 
 
 # 📦 Livrables attendus

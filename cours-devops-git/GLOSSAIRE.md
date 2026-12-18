@@ -72,6 +72,7 @@
 | **Requête** (ch. 6) | Une question posée à une base de données, écrite en SQL. Exemple : `SELECT * FROM ventes WHERE region = 'Paris';`. |
 | **`requirements.txt`** (ch. 5) | La « liste de courses » d'un projet Python : les paquets à installer (`streamlit`, `pandas`, `duckdb`, `dbt-core`…). |
 | **Retour arrière** / *rollback* (ch. 1) | Remettre en ligne la version précédente d'une application quand la nouvelle pose problème. Avec Git, on annule un commit par un nouveau commit : `git revert` (ch. 3). |
+| **Rétrospective** (ch. 1) | Réunion de fin de sprint où l'équipe agile examine ce qui a marché et ce qu'elle change pour le sprint suivant. |
 | **SHA-1** / *hash* (ch. 3) | L'identifiant unique d'un commit (40 caractères, souvent abrégés aux 7 premiers). |
 | **Silo** (ch. 1) | Une équipe isolée qui travaille dans son coin, sans communiquer avec les autres. |
 | **Sprint** (ch. 1) | Période courte (souvent 2 semaines) au bout de laquelle une équipe agile livre quelque chose qui fonctionne. |
