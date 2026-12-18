@@ -110,4 +110,4 @@ Le projet doit être réalisé en équipe de 4 (les équipes du cours), avec une
   * Finalisation du fichier README.md.
 
 ## 📬 Soumission
-Envoyez votre livrable avec intitulé **MBAESG_EVALUATION_MANAGEMENT_OPERATIONNEL_2026** à l'adresse suivante : **axel@logbrain.fr**
+Envoyez votre livrable avec intitulé **MBAESG_EVALUATION_MANAGEMENT_OPERATIONNEL** à l'adresse suivante : **axel@logbrain.fr**
