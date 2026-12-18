@@ -1,7 +1,7 @@
 # 📋 L'antisèche Snowflake
 
 > Gardez-la ouverte dans un onglet pendant les exercices : c'est autorisé, et même recommandé ! 😉
-> Les commandes sont présentées dans l'ordre où vous les découvrez en séance. Les noms comme `MA_TABLE`, `MON_STAGE`, `TON_PSEUDO` ou `TON_UTILISATEUR` sont à remplacer par les vôtres.
+> Les commandes sont présentées dans l'ordre où vous les découvrez en séance. Les noms comme `MA_TABLE`, `MON_STAGE`, `<VOTRE_PSEUDO>` ou `<VOTRE_UTILISATEUR>` sont à remplacer par les vôtres.
 
 ## 🧭 Le contexte : où suis-je ? (chapitre 3)
 
@@ -109,8 +109,9 @@ SELECT * FROM VENTES BEFORE(STATEMENT => 'id_requete'); -- juste avant une requ�
 
 UPDATE VENTES SET quantite = 0;          -- oups !
 SET oups = LAST_QUERY_ID();              -- à faire IMMÉDIATEMENT après
-CREATE OR REPLACE TABLE VENTES AS
-  SELECT * FROM VENTES BEFORE(STATEMENT => $oups);
+CREATE TABLE VENTES_OK CLONE VENTES BEFORE(STATEMENT => $oups);
+ALTER TABLE VENTES SWAP WITH VENTES_OK;  -- on vérifie VENTES_OK avant
+DROP TABLE VENTES_OK;
 
 DROP TABLE VENTES;
 UNDROP TABLE VENTES;                     -- ressuscitée !
@@ -179,12 +180,12 @@ SELECT SNOWFLAKE.CORTEX.COMPLETE('mistral-large2', 'Votre prompt ici');     -- p
 ```sql
 CREATE OR REPLACE API INTEGRATION GITHUB_INTEGRATION
   API_PROVIDER = git_https_api
-  API_ALLOWED_PREFIXES = ('https://github.com/TON_PSEUDO')
+  API_ALLOWED_PREFIXES = ('https://github.com/<VOTRE_PSEUDO>')
   ENABLED = TRUE;
 
 CREATE OR REPLACE GIT REPOSITORY DATACAFE_REPO
   API_INTEGRATION = GITHUB_INTEGRATION
-  ORIGIN = 'https://github.com/TON_PSEUDO/datacafe-snowflake.git';
+  ORIGIN = 'https://github.com/<VOTRE_PSEUDO>/datacafe-snowflake.git';
 
 ALTER GIT REPOSITORY DATACAFE_REPO FETCH;              -- le « git pull » de Snowflake
 LS @DATACAFE_REPO/branches/main/sql/;
@@ -199,7 +200,7 @@ GRANT USAGE ON WAREHOUSE DATACAFE_WH          TO ROLE ANALYSTE_DATACAFE;
 GRANT USAGE ON DATABASE DATACAFE              TO ROLE ANALYSTE_DATACAFE;
 GRANT USAGE ON SCHEMA DATACAFE.GOLD           TO ROLE ANALYSTE_DATACAFE;
 GRANT SELECT ON ALL TABLES IN SCHEMA DATACAFE.GOLD TO ROLE ANALYSTE_DATACAFE;
-GRANT ROLE ANALYSTE_DATACAFE TO USER TON_UTILISATEUR;
+GRANT ROLE ANALYSTE_DATACAFE TO USER <VOTRE_UTILISATEUR>;
 SHOW GRANTS TO ROLE ANALYSTE_DATACAFE;
 ```
 

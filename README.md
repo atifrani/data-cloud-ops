@@ -64,7 +64,7 @@ La suite du cours DevOps : DataCafé a grandi, et ses données partent dans le c
 | Chapitre | Au programme | Durée |
 |---|---|---|
 | [1 · Des données à la décision](cours-architecture-data-snowflake-m1/1.DONNEES-BI.md) | Données et information, Big Data, OLTP et OLAP, architecture BI | 3h |
-| [2 · Modéliser un entrepôt de données](cours-architecture-data-snowflake-m1/2.MODELISATION.md) | Data warehouse, data mart, modèles en étoile et en flocon, ETL et ELT | 4h |
+| [2 · Modéliser un entrepôt de données](cours-architecture-data-snowflake-m1/2.MODELISATION.md) | Data warehouse, data mart, modèles en étoile, en flocon et en constellation, ETL et ELT | 4h |
 | [3 · Premiers pas dans Snowflake](cours-architecture-data-snowflake-m1/3.SNOWFLAKE.md) | Architecture de Snowflake, entrepôts virtuels, crédits, données JSON | 4h |
 | [4 · Charger et analyser des données massives](cours-architecture-data-snowflake-m1/4.CITIBIKE.md) | Stages S3, `COPY INTO`, cache, clonage, Time Travel sur les données Citi Bike | 4h |
 

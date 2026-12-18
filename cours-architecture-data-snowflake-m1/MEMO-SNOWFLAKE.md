@@ -96,7 +96,7 @@ SELECT $1, $2, $3 FROM @MON_STAGE (FILE_FORMAT => 'MON_CSV') LIMIT 10;
 COPY INTO MA_TABLE
   FROM @MON_STAGE
   FILE_FORMAT = (FORMAT_NAME = 'MON_CSV')
-  PATTERN = '.*\.csv.*';
+  PATTERN = '.*[.]csv.*';
 ```
 
 > Snowflake se souvient des fichiers déjà chargés (pendant 64 jours) : relancer le même `COPY INTO` ne crée pas de doublons. Pour vider une table : `TRUNCATE TABLE MA_TABLE;`.
@@ -225,7 +225,7 @@ st.dataframe(df)
 ```sql
 SHOW TASKS;                                   -- la colonne "state" doit être "suspended"
 ALTER TASK MA_TACHE SUSPEND;                  -- pour chaque tâche encore "started"
-SHOW WAREHOUSES;                              -- toutes en XSMALL avec AUTO_SUSPEND
+SHOW WAREHOUSES;                              -- toutes en XSMALL (ou SMALL pour ANALYTICS_WH) avec AUTO_SUSPEND
 ALTER WAREHOUSE MON_WH SET WAREHOUSE_SIZE = 'XSMALL';
 ALTER WAREHOUSE MON_WH SUSPEND;
 ```

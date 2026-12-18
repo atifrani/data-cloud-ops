@@ -190,7 +190,7 @@ Comme à l'[exercice 2.1](2.MODELISATION.md), **avant d'écrire une ligne de SQL
 4. Dessinez le modèle en **mermaid** (`erDiagram`, comme au chapitre 2) dans `docs/modele.md`, avec une ligne d'explication par table.
 
 > [!TIP]
-> Posez-vous la question du **double comptage** ([exercice 2.6](2.MODELISATION.md)) : une entreprise peut avoir plusieurs secteurs dans `company_industries`. Que deviennent vos comptages d'offres si vous joignez sans réfléchir ?
+> Posez-vous la question du **double comptage** ([exercice 2.5](2.MODELISATION.md)) : une entreprise peut avoir plusieurs secteurs dans `company_industries`. Que deviennent vos comptages d'offres si vous joignez sans réfléchir ?
 
 ### 🟢 Étape 2 : la mise en place (`01_setup.sql`)
 
@@ -214,7 +214,7 @@ Comme à la section 3.8 du [chapitre 3](3.SNOWFLAKE.md), construisez vos dimensi
 - extraire les champs des JSON (`v:company_id::NUMBER`...) ;
 - typer les colonnes (nombres, dates, booléens) ;
 - supprimer les doublons, gérer les valeurs vides (une catégorie « Inconnu » plutôt qu'une ligne qui disparaît) ;
-- 🟡 rendre les salaires comparables (par exemple, tout convertir en salaire annuel selon `pay_period`) ;
+- 🟢 rendre les salaires comparables (par exemple, tout convertir en salaire annuel selon `pay_period`) ;
 - 🟡 garder la **dernière** mesure d'effectif de chaque entreprise (`employee_counts`).
 
 ### 🟢 Étape 5 : les contrôles qualité (`04_qualite.sql`)
@@ -244,7 +244,7 @@ Une application **Streamlit dans Snowflake** (comme à l'exercice 4.8 du [chapit
 ### 🟡 Pour aller plus loin
 
 - une analyse supplémentaire avec un fichier bonus : les avantages proposés (`benefits.csv`), les compétences les plus demandées (`job_skills.csv`)... en l'ajoutant proprement à votre modèle (constellation ? dimension supplémentaire ?) ;
-- un **data mart** : une vue par responsable, comme à la section 2.5 du [chapitre 2](2.MODELISATION.md) (« la vitrine du recrutement » pour Mme Durand) ;
+- un **data mart** : une vue par métier recruté, comme à la section 2.5 du [chapitre 2](2.MODELISATION.md) (« la vitrine du recrutement » pour Mme Durand) ;
 - le télétravail : quelle part des offres l'autorise, selon la taille de l'entreprise ?
 
 ### 🔴 Défi

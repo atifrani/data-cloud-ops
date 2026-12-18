@@ -29,11 +29,11 @@ Ce cours est la **suite** du cours Agilité, Git & DevOps. Pas de panique si vou
 | ⏳🤝 versionner avec Git et collaborer sur GitHub | chapitres 3 et 4 | ranger chaque script dans le dépôt `datacafe-snowflake`, une branche et une Pull Request par chapitre |
 | 📊 créer une appli avec Streamlit | chapitre 5 | construire des tableaux de bord **dans** Snowflake |
 | 🦆 interroger des données en SQL avec DuckDB | chapitre 6 | prototyper votre entrepôt sur votre laptop, puis faire tourner le **même SQL** dans Snowflake |
-| 🏗️ construire un pipeline bronze / silver / gold avec dbt | chapitre 7 | bâtir l'architecture médaillon dans le cloud |
-| ♾️ la boucle DevOps et CALMS | chapitre 1 | mettre en place la boucle **DataOps** de DataCafé |
+| 🏗️ construire un pipeline bronze / silver / gold avec dbt | chapitre 7 | séparer brut (BRONZE) et étoile (GOLD) |
+| ♾️ la boucle DevOps et CALMS | chapitre 1 | livrer chaque chapitre par branche + PR (le DataOps complet viendra en Partie 2) |
 
 > [!TIP]
-> **Vous n'avez pas suivi le cours 1 ?** Vous pouvez quand même suivre celui-ci. Il vous faut au minimum un compte GitHub, Git et VS Code installés. Les chapitres 2, 3 et 4 du cours 1 expliquent tout pas à pas ; gardez aussi l'[antisèche Git](../cours-devops-git/MEMO-GIT.md) sous la main.
+> **Vous n'avez pas suivi le cours 1 ?** Vous pouvez quand même suivre celui-ci. Il vous faut au minimum un compte GitHub, Git et VS Code installés, et DuckDB ([chapitre 6 du cours 1](../cours-devops-git/6.DUCKDB.md)). Les chapitres 2, 3 et 4 du cours 1 expliquent tout pas à pas ; gardez aussi l'[antisèche Git](../cours-devops-git/MEMO-GIT.md) sous la main.
 
 ---
 

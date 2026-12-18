@@ -1,6 +1,6 @@
 # 🏆 Projet d'évaluation : le marché de l'emploi LinkedIn avec Snowflake
 
-> **🎬 Épilogue : DataCafé recrute !**
+> **🎬 Épisode bonus : DataCafé recrute !**
 >
 > Grâce à votre travail, DataCafé a ouvert ses kiosques à New York et signé avec les hôtes de Berlin. Il faut maintenant recruter : des baristas, des data analysts, un deuxième architecte data... Mme Durand veut comprendre le marché de l'emploi avant de publier ses offres : *« Quels postes sont les plus demandés ? Quels salaires proposer ? Les petites entreprises recrutent-elles autant que les grandes ? »*
 >
@@ -15,7 +15,7 @@
 | 🗓️ **Suivi** | Le projet est présenté en classe à la fin du [chapitre 8](8.DATAOPS.md). Le professeur fixe avec vous des points d'étape (dates annoncées en classe) : venez-y avec votre dépôt à jour et vos questions |
 
 > [!NOTE]
-> **Vous avez fait le [projet M1](../cours-architecture-data-snowflake-m1/PROJET-M1.md) ?** Partez de votre dépôt `linkedin-entrepot` : vos scripts de chargement et votre étoile deviennent les couches bronze et gold, et il vous reste à ajouter la couche silver, les contrôles et les bonus de la Partie 2. Dites-le dans votre README. **Vous arrivez en M2 sans la Partie 1 ?** Le chapitre 0 et le [chapitre 4 de la Partie 1](../cours-architecture-data-snowflake-m1/4.CITIBIKE.md) (stage, format, `COPY INTO`) vous donnent tout ce qu'il faut pour démarrer.
+> **Vous avez fait le [projet M1](../cours-architecture-data-snowflake-m1/PROJET-M1.md) ?** Partez de votre dépôt `linkedin-entrepot` (renommez-le `linkedin-snowflake`) : vos scripts de chargement et votre étoile deviennent les couches bronze et gold, et il vous reste à ajouter la couche silver, les contrôles et les bonus de la Partie 2. Dites-le dans votre README. **Vous arrivez en M2 sans la Partie 1 ?** Le chapitre 0 et le [chapitre 4 de la Partie 1](../cours-architecture-data-snowflake-m1/4.CITIBIKE.md) (stage, format, `COPY INTO`) vous donnent tout ce qu'il faut pour démarrer.
 
 ---
 

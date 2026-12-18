@@ -15,7 +15,7 @@
 | **Cache de résultats** / *result cache* (ch. 4) | Snowflake garde le résultat d'une requête pendant 24 heures : si on relance exactement la même requête sur des données inchangées, la réponse est instantanée et ne consomme pas de calcul. |
 | **Clé de substitution** / *surrogate key* (ch. 2) | Un numéro technique (1, 2, 3...) donné à chaque ligne d'une dimension, utilisé à la place du nom pour relier la table de faits aux dimensions. |
 | **Clé étrangère** (ch. 2) | Une colonne qui pointe vers la clé d'une autre table (par exemple `produit_id` dans la table de faits). |
-| **Clonage zéro copie** / *zero-copy cloning* (ch. 3) | Copie instantanée d'une table, d'un schéma ou d'une base, sans dupliquer les données tant qu'on ne les modifie pas. `CREATE ... CLONE ...` |
+| **Clonage zéro copie** / *zero-copy cloning* (ch. 4) | Copie instantanée d'une table, d'un schéma ou d'une base, sans dupliquer les données tant qu'on ne les modifie pas. `CREATE ... CLONE ...` |
 | **Cloud** (ch. 3) | Des serveurs, du stockage et des logiciels loués à la demande chez un fournisseur (AWS, Azure, Google Cloud), et utilisés à travers Internet. |
 | **Constellation** (ch. 2) | Un modèle de données avec plusieurs tables de faits qui partagent des dimensions communes. |
 | **COPY INTO** (ch. 4) | La commande Snowflake qui charge des fichiers d'un stage dans une table (ou, dans l'autre sens, qui exporte une table vers des fichiers). |
@@ -67,7 +67,7 @@
 | **Table de faits** (ch. 2) | La table centrale d'une étoile : une ligne par événement (une vente...), avec des clés vers les dimensions et des mesures. |
 | **Table dynamique** (ch. 5) | Une table définie par une requête, que Snowflake tient à jour tout seul en respectant un délai de fraîcheur (`TARGET_LAG`). |
 | **Task** / **tâche** (ch. 5) | Une instruction SQL que Snowflake exécute tout seul selon un horaire (CRON) ou après une autre tâche. Elle est créée **suspendue** et consomme des crédits quand elle tourne. |
-| **Time Travel** (ch. 3) | La capacité de Snowflake à lire ou restaurer une table telle qu'elle était dans le passé (`AT`, `BEFORE`, `UNDROP`), pendant la durée de rétention. |
+| **Time Travel** (ch. 4) | La capacité de Snowflake à lire ou restaurer une table telle qu'elle était dans le passé (`AT`, `BEFORE`, `UNDROP`), pendant la durée de rétention. |
 | **Token** (ch. 7) | Un morceau de mot. Les modèles d'IA lisent et écrivent par tokens, et leur coût est calculé en tokens. |
 | **VARIANT** (ch. 3) | Le type de colonne Snowflake qui peut contenir du JSON (ou d'autres données semi-structurées). On y lit avec `colonne:champ::TYPE`. |
 | **Vue** / *view* (ch. 2) | Une requête enregistrée sous un nom, qu'on interroge comme une table. Elle ne stocke pas de données. |

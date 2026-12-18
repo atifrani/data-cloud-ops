@@ -7,7 +7,7 @@
 |---|---|
 | **Agrégat** / **agrégation** (ch. 1) | Un chiffre qui résume plusieurs lignes : une somme, une moyenne, un nombre de lignes... En SQL : `SUM`, `AVG`, `COUNT`, souvent avec `GROUP BY`. |
 | **API Integration** (ch. 8) | Objet Snowflake qui autorise Snowflake à parler à un service extérieur, par exemple GitHub, et seulement à certaines adresses. |
-| **Architecture médaillon** (ch. 2) | Organisation des données en trois couches : 🥉 **bronze** (brut), 🥈 **silver** (nettoyé), 🥇 **gold** (prêt pour l'analyse). |
+| **Architecture médaillon** (ch. 1) | Organisation des données en trois couches : 🥉 **bronze** (brut), 🥈 **silver** (nettoyé), 🥇 **gold** (prêt pour l'analyse). |
 | **AUTO_SUSPEND** / **AUTO_RESUME** (ch. 3) | Réglages d'un entrepôt virtuel : il s'endort tout seul après N secondes sans requête, et se réveille tout seul à la requête suivante. Indispensables pour économiser les crédits. |
 | **Big Data** (ch. 1) | Des données trop volumineuses, trop rapides ou trop variées pour les outils classiques. On les décrit avec les **4 V**. |
 | **BI** / *Business Intelligence* (ch. 1) | L'informatique décisionnelle : l'ensemble des outils et méthodes qui transforment les données de l'entreprise en informations utiles aux décideurs. |
@@ -24,7 +24,7 @@
 | **CRON** (ch. 5) | Une façon d'écrire un horaire en 5 champs : minute, heure, jour du mois, mois, jour de la semaine. `0 6 * * *` = tous les jours à 6h00 ; `*/2 * * * *` = toutes les 2 minutes. |
 | **CSV** (ch. 1) | *Comma-Separated Values* : un tableau écrit en texte, une ligne par enregistrement, des valeurs séparées par des virgules. |
 | **DAG** (ch. 5) | *Directed Acyclic Graph* : un enchaînement d'étapes reliées par des flèches, toujours dans le même sens, sans boucle. Un arbre de tâches ou un projet dbt forme un DAG. |
-| **Data lake** (ch. 1) | Un « lac » où l'on stocke tous les fichiers bruts, quel que soit leur format, souvent dans un stockage cloud comme S3. |
+| **Data lake** | Un « lac » où l'on stocke tous les fichiers bruts, quel que soit leur format, souvent dans un stockage cloud comme S3. |
 | **Data mart** (ch. 2) | Un petit entrepôt (ou une simple vue) taillé pour un métier ou une question précise : les ventes de Paris, les avis clients... |
 | **Data warehouse** / **entrepôt de données** (ch. 2) | La base de données centrale de l'analyse : elle **intègre** les données de toutes les sources, les **historise** et les **organise** pour répondre aux questions des décideurs. |
 | **DataOps** (ch. 8) | L'application de la culture DevOps aux données : versionner, tester, automatiser et déployer les pipelines de données en toute sécurité. |
@@ -42,22 +42,22 @@
 | **Grain** (ch. 2) | Ce que représente **une ligne** d'une table de faits : une vente, une commande, un avis, un jour... On le choisit avant de construire la table. |
 | **Hallucination** (ch. 7) | Quand un modèle d'IA invente une information fausse, avec beaucoup d'assurance. D'où la règle : l'IA propose, l'humain vérifie. |
 | **JSON** (ch. 1) | *JavaScript Object Notation* : un format texte de données semi-structurées, fait de paires `"clé": valeur`, d'objets `{ }` et de listes `[ ]`. |
-| **Key-pair** / **paire de clés** (ch. 6) | Une méthode de connexion sans mot de passe : une clé **privée** reste sur votre ordinateur (jamais dans Git !), la clé **publique** est donnée à Snowflake. |
-| **KPI** (ch. 1) | *Key Performance Indicator* : un indicateur clé de performance, comme le chiffre d'affaires par ville ou la note moyenne des avis. |
+| **Key-pair** / **paire de clés** (ch. 3) | Une méthode de connexion sans mot de passe : une clé **privée** reste sur votre ordinateur (jamais dans Git !), la clé **publique** est donnée à Snowflake. |
+| **KPI** | *Key Performance Indicator* : un indicateur clé de performance, comme le chiffre d'affaires par ville ou la note moyenne des avis. |
 | **LLM** (ch. 7) | *Large Language Model*, grand modèle de langage : une IA entraînée sur d'énormes quantités de texte, capable de comprendre et de produire du texte (Mistral, Llama, Claude...). |
 | **MFA** (ch. 3) | *Multi-Factor Authentication* : une connexion qui demande un deuxième facteur en plus du mot de passe (un code sur le téléphone, par exemple). |
 | **Mesure** (ch. 2) | Une valeur numérique d'une table de faits qu'on peut additionner ou moyenner : quantité, montant... |
-| **Moindre privilège** (ch. 8) | Le principe de sécurité qui consiste à donner à chacun **uniquement** les droits dont il a besoin. |
+| **Moindre privilège** (ch. 3) | Le principe de sécurité qui consiste à donner à chacun **uniquement** les droits dont il a besoin. |
 | **MPP** (ch. 3) | *Massively Parallel Processing* : le travail est découpé et réparti entre plusieurs machines qui calculent en même temps. |
 | **Normalisation** (ch. 2) | Ranger les données sans répétition, en les découpant en plusieurs tables reliées. Idéal pour les applications (OLTP), moins pour l'analyse. |
 | **OLAP** (ch. 1) | *Online Analytical Processing* : les systèmes qui **analysent** l'activité (tendances, totaux, comparaisons). Ils lisent beaucoup de lignes à la fois. |
 | **OLTP** (ch. 1) | *Online Transaction Processing* : les systèmes qui **font tourner** l'entreprise (prendre une commande, éditer une facture). Beaucoup de petites écritures, très rapides. |
 | **Pipe** / **Snowpipe** (ch. 5) | Le service de Snowflake qui charge automatiquement les nouveaux fichiers dès qu'ils arrivent dans un stage. |
 | **Prompt** (ch. 7) | Les instructions données à un modèle d'IA. Un bon prompt précise le rôle, les données, la tâche, le format attendu et les limites. |
-| **Resource monitor** (ch. 8) | Un objet Snowflake qui surveille la consommation de crédits et peut prévenir ou arrêter les entrepôts quand un plafond est atteint. |
+| **Resource monitor** (ch. 4) | Un objet Snowflake qui surveille la consommation de crédits et peut prévenir ou arrêter les entrepôts quand un plafond est atteint. |
 | **Rôle** (ch. 3) | Un ensemble de droits dans Snowflake (`ACCOUNTADMIN`, `SYSADMIN`, un rôle `ANALYSTE`...). On donne des rôles aux utilisateurs plutôt que des droits un par un. |
 | **S3** (ch. 4) | *Amazon Simple Storage Service* : le service de stockage de fichiers d'Amazon Web Services (AWS). |
-| **Schéma** (ch. 2) | Un « rayon » à l'intérieur d'une base de données, qui regroupe des tables et des vues (`BRONZE`, `SILVER`, `GOLD`...). |
+| **Schéma** (ch. 3) | Un « rayon » à l'intérieur d'une base de données, qui regroupe des tables et des vues (`BRONZE`, `SILVER`, `GOLD`...). |
 | **Schéma en étoile** (ch. 2) | Le modèle classique d'un entrepôt : une table de faits au centre, reliée à des dimensions tout autour. |
 | **Sentiment** (ch. 7) | Le ton positif, neutre ou négatif d'un texte. La fonction Cortex `SENTIMENT` renvoie un score entre -1 (très négatif) et 1 (très positif). |
 | **Snowsight** (ch. 3) | L'interface web de Snowflake, où l'on écrit les requêtes dans des **worksheets**. |

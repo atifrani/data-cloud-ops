@@ -75,7 +75,7 @@ Chaque version est une **étiquette Git** (`git tag`), notée dans le tableau «
 | `produit` | Le café vendu | `Espresso` |
 | `region` | La ville de la boutique | `Paris` |
 | `quantite` | Nombre de tasses vendues | `42` |
-| `prix_unitaire` | Prix d'une tasse, en euros | `2.0` |
+| `prix_unitaire` | Prix d'une tasse, en euros TTC | `2.0` |
 
 ### Les chiffres de référence
 

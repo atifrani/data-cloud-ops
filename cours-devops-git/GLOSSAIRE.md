@@ -48,7 +48,7 @@
 | **Index** / *staging area* (ch. 3) | La « salle d'attente » où l'on prépare ce qui partira dans le prochain commit (`git add`). |
 | **Issue** (ch. 4) | Un ticket sur GitHub : bug, idée ou tâche à réaliser. |
 | **`JOIN`** (ch. 6) | Clause SQL qui croise deux tables grâce à une colonne commune (ici `region`). L'équivalent de la RECHERCHEV d'Excel. `LEFT JOIN` garde aussi les lignes sans correspondance. |
-| **Kanban** (ch. 1) | Tableau de suivi des tâches en colonnes : « À faire / En cours / Terminé ». |
+| **Kanban** (ch. 1) | Tableau de suivi des tâches en colonnes : « À faire / En cours / Fait ». |
 | **Lean** (ch. 1) | Principe venu de Toyota : produire sans gaspillage, par petits lots, en s'améliorant en continu. |
 | **Lineage** / graphe (ch. 7) | Le schéma qui montre d'où vient chaque table : des fichiers bruts jusqu'aux indicateurs. dbt le dessine tout seul grâce à `ref()`. |
 | **Lot** / *batch* (ch. 1) | L'ensemble des changements mis en ligne en une seule fois. Plus le lot est petit, plus la livraison est sûre. |
@@ -57,7 +57,7 @@
 | **Modèle** (ch. 7) | Dans dbt, un fichier `.sql` qui contient un seul `SELECT`. Le nom du fichier devient le nom de la table créée. |
 | **Mur de la confusion** (ch. 1) | La séparation entre les équipes DEV et OPS, causée par leurs objectifs opposés. |
 | **Non-régression** (ch. 6) | Vérifier qu'une modification (un nouvel outil, un nouveau calcul) n'a **pas** changé les résultats qui étaient justes avant. |
-| **Open source** (ch. 2) | Logiciel dont le code source est public, que chacun peut lire, utiliser et améliorer. |
+| **Open source** (ch. 4) | Logiciel dont le code source est public, que chacun peut lire, utiliser et améliorer. |
 | **pandas** (ch. 5) | La bibliothèque Python la plus utilisée pour manipuler des tableaux de données (les DataFrames). |
 | **pip** (ch. 5) | L'outil qui installe les paquets Python : `python -m pip install -r requirements.txt`. |
 | **Post-mortem** (ch. 1) | Rapport écrit après une panne : les faits, l'impact, les causes et les actions à mener, sans chercher de coupable. |
@@ -66,9 +66,9 @@
 | **Pull Request** / **PR** (ch. 4) | Demande de relecture et de fusion d'une branche, sur GitHub. |
 | **Push** (ch. 4) | Envoyer ses commits locaux vers le dépôt distant. Commande `git push`. |
 | **Python** (ch. 5) | Langage de programmation simple à lire, très utilisé en data. L'application DataCafé est écrite en Python. |
-| **README** (ch. 4) | Fichier `README.md` qui présente un projet ; GitHub l'affiche sur la page d'accueil du dépôt. |
+| **README** (ch. 2) | Fichier `README.md` qui présente un projet ; GitHub l'affiche sur la page d'accueil du dépôt. |
 | **`ref()`** (ch. 7) | Dans un modèle dbt, `{{ ref('autre_modele') }}` désigne un autre modèle : dbt en déduit l'ordre d'exécution et le graphe. |
-| **Release** (ch. 1 et 4) | Une version stable et publiée d'un logiciel. |
+| **Release** (ch. 1, 3 et 4) | Une version stable et publiée d'un logiciel. |
 | **Requête** (ch. 6) | Une question posée à une base de données, écrite en SQL. Exemple : `SELECT * FROM ventes WHERE region = 'Paris';`. |
 | **`requirements.txt`** (ch. 5) | La « liste de courses » d'un projet Python : les paquets à installer (`streamlit`, `pandas`, `duckdb`, `dbt-core`…). |
 | **Retour arrière** / *rollback* (ch. 1) | Remettre en ligne la version précédente d'une application quand la nouvelle pose problème. Avec Git, on annule un commit par un nouveau commit : `git revert` (ch. 3). |

@@ -86,7 +86,7 @@ flowchart LR
 | Supprimer une branche fusionnée | `git branch -d nom-de-branche` |
 | Envoyer une nouvelle branche sur GitHub | `git push -u origin nom-de-branche` |
 
-**Le GitHub Flow, en 7 étapes :**
+**Le GitHub Flow, pas à pas :**
 `git switch main` → `git pull` → `git switch -c ma-branche` → *modifier* → `git add` + `git commit` → `git push -u origin ma-branche` → **Pull Request sur GitHub** → relecture → fusion → `git switch main` + `git pull`
 
 ## 🚨 Le bouton panique
@@ -97,7 +97,7 @@ flowchart LR
 | J'ai fait un `git add` de trop | `git restore --staged fichier` |
 | Faute dans le message de mon **dernier** commit (pas encore poussé) | `git commit --amend -m "Nouveau message"` |
 | Un commit a tout cassé (même s'il est déjà poussé) : l'**annuler** proprement | `git revert --no-edit <id>` (crée un nouveau commit qui défait l'ancien) |
-| Une étiquette posée au mauvais endroit (pas encore poussée) | `git tag -a -f v0.3 -m "…"` sur le bon commit (ou `git tag -d v0.3` pour la supprimer) |
+| Une étiquette posée au mauvais endroit (pas encore poussée) | `git tag -a -f v0.3 <id> -m "…"` sur le bon commit (ou `git tag -d v0.3` pour la supprimer) |
 | `git push` refusé : *rejected (fetch first)* | `git pull` puis `git push` |
 | `CONFLICT` après un `git pull` ou un `git merge` | Ouvrir le fichier, choisir la bonne version, supprimer les marqueurs `<<<<<<<` `=======` `>>>>>>>`, puis `git add fichier` et `git commit` |
 | `fatal: Need to specify how to reconcile divergent branches` | `git config --global pull.rebase false` puis refaire `git pull` |

@@ -2,7 +2,7 @@
 
 > **DataCafé, saison 2, deuxième partie : industrialiser la donnée.** L'entrepôt de DataCafé tourne dans Snowflake : les ventes, les avis clients, des millions de trajets Citi Bike. Un partenariat avec des hôtes Airbnb à Berlin arrive. Il faut maintenant que tout tourne **sans Léa** : chargements automatiques, données fiables, IA, et une chaîne de mise en production digne de ce nom.
 >
-> Mme Durand, la directrice générale, veut « piloter DataCafé par la donnée ». Léa, la responsable technique, vous nomme **architectes data** : à vous de concevoir l'entrepôt de données de l'entreprise et de le construire dans le cloud avec **Snowflake**.
+> Mme Durand, la directrice générale, veut « piloter DataCafé par la donnée ». Léa, la responsable technique, vous confie l'industrialisation de l'entrepôt **Snowflake** : à vous de l'automatiser, le fiabiliser, l'enrichir et le sécuriser.
 >
 > **Ce cours est très pratique.** Chaque notion est présentée en cours, démontrée en direct, puis pratiquée en classe sur de vraies données. Vous y réutilisez tout ce que vous avez appris dans le cours [Environnement de développement : Agilité, Git & DevOps](../cours-devops-git/README.md) : VS Code, Git, GitHub, DuckDB, dbt et Streamlit.
 
@@ -21,16 +21,19 @@
 
 ## 🎒 Ce que vous avez déjà dans votre sac
 
-Ce cours est la **suite** du cours Agilité, Git & DevOps. Pas de panique si vous avez oublié des choses : chaque chapitre rappelle les commandes dont il a besoin, avec un lien vers le chapitre d'origine.
+Ce cours est la **suite** de la Partie 1 (M1), elle-même suite du cours Agilité, Git & DevOps. Pas de panique si vous avez oublié des choses : chaque chapitre rappelle les commandes dont il a besoin, avec un lien vers le chapitre d'origine.
 
-| Vous savez déjà... | Appris au cours 1 | Ici, vous vous en servirez pour... |
+| Vous savez déjà... | Appris au cours 1 ou en Partie 1 | Ici, vous vous en servirez pour... |
 |---|---|---|
-| 🛠️ utiliser VS Code et le terminal | chapitre 2 | écrire vos scripts SQL et votre documentation |
-| ⏳🤝 versionner avec Git et collaborer sur GitHub | chapitres 3 et 4 | ranger chaque script dans le dépôt `datacafe-snowflake`, une branche et une Pull Request par chapitre |
-| 📊 créer une appli avec Streamlit | chapitre 5 | construire des tableaux de bord **dans** Snowflake |
-| 🦆 interroger des données en SQL avec DuckDB | chapitre 6 | prototyper votre entrepôt sur votre laptop, puis faire tourner le **même SQL** dans Snowflake |
-| 🏗️ construire un pipeline bronze / silver / gold avec dbt | chapitre 7 | bâtir l'architecture médaillon dans le cloud |
-| ♾️ la boucle DevOps et CALMS | chapitre 1 | mettre en place la boucle **DataOps** de DataCafé |
+| 🛠️ utiliser VS Code et le terminal | cours 1, chapitre 2 | écrire vos scripts SQL et votre documentation |
+| ⏳🤝 versionner avec Git et collaborer sur GitHub | cours 1, chapitres 3 et 4 | ranger chaque script dans le dépôt `datacafe-snowflake`, une branche et une Pull Request par chapitre |
+| 📊 créer une appli avec Streamlit | cours 1, chapitre 5 | construire des tableaux de bord **dans** Snowflake |
+| 🦆 interroger des données en SQL avec DuckDB | cours 1, chapitre 6 | prototyper votre entrepôt sur votre laptop, puis faire tourner le **même SQL** dans Snowflake |
+| 🏗️ construire un pipeline bronze / silver / gold avec dbt | cours 1, chapitre 7 | bâtir l'architecture médaillon dans le cloud |
+| ♾️ la boucle DevOps et CALMS | cours 1, chapitre 1 | mettre en place la boucle **DataOps** de DataCafé |
+| ⭐ modéliser en étoile : faits et dimensions | Partie 1, chapitre 2 | construire la couche gold des données Airbnb |
+| ❄️ entrepôts virtuels, crédits, `VARIANT` dans Snowflake | Partie 1, chapitre 3 | faire tourner vos pipelines sans exploser la facture |
+| 📦 stage S3, file format, `COPY INTO` | Partie 1, chapitre 4 | automatiser les chargements (tâches, Snowpipe) |
 
 > [!TIP]
 > **Vous n'avez pas suivi le cours 1 ?** Vous pouvez quand même suivre celui-ci. Il vous faut au minimum un compte GitHub, Git et VS Code installés. Les chapitres 2, 3 et 4 du cours 1 expliquent tout pas à pas ; gardez aussi l'[antisèche Git](../cours-devops-git/MEMO-GIT.md) sous la main.
@@ -48,7 +51,7 @@ flowchart LR
     C8 --> P["🏆 Projet<br/>LinkedIn"]
 ```
 
-**15 heures** au total : 1h + 3h30 + 4h + 3h + 3h30. Les chapitres gardent leur numéro de la saison 2 complète (5 à 8), pour que les deux classes parlent du même « chapitre 5 ».
+**15 heures** au total : 1h + 3h30 + 4h + 3h + 3h30 (plus 15 min de pause au chapitre 8 si ses deux séances ont lieu le même jour). Les chapitres gardent leur numéro de la saison 2 complète (5 à 8), pour que les deux classes parlent du même « chapitre 5 ».
 
 | Chapitre | Au programme | Durée | Badge |
 |---|---|---|---|
@@ -56,7 +59,7 @@ flowchart LR
 | [**5 · Automatiser les pipelines**](5.PIPELINES.md) | Tasks et CRON, arbres de tâches, Streams, tables dynamiques, Snowpipe. Les commandes de DataCafé arrivent toutes seules. | 3h30 (2 × 1h40 + pause) | ⏱️ Chef d'orchestre |
 | [**6 · L'architecture médaillon dans Snowflake**](6.MEDAILLON.md) | Bronze, silver et gold sur les données Airbnb, contrôles qualité en SQL, et en défi le même pipeline avec dbt. | 4h (2 × 1h55 + pause) | 🥇 Orfèvre des données |
 | [**7 · L'IA au service des données**](7.CORTEX-IA.md) | Les fonctions IA de Snowflake Cortex (traduction, sentiment, résumé, questions-réponses) sur les avis DataCafé et Airbnb, et une appli Streamlit. | 3h | 🤖 Dompteur d'IA |
-| [**8 · La boucle DevOps de la donnée**](8.DATAOPS.md) | Environnements DEV et PROD par clonage, Time Travel, Snowflake branché sur GitHub, rôles et droits, tableau de bord final. | 3h30 (2 × 1h45) | ♾️ Ingénieur DataOps |
+| [**8 · La boucle DevOps de la donnée**](8.DATAOPS.md) | Environnements DEV et PROD par clonage, Time Travel, Snowflake branché sur GitHub, rôles et droits, tableau de bord final. | 3h30 + 15 min de pause (2 × 1h45) | ♾️ Ingénieur DataOps |
 
 > [!IMPORTANT]
 > **Avant le chapitre 0**, créez votre **compte Snowflake** avec la double authentification (section 🏠 du [chapitre 0](0.REMISE-A-NIVEAU.md)), même si vous en aviez un l'an dernier : l'essai dure 120 jours. Ensuite, avant chaque séance, regardez la ligne **🧰 Matériel / à installer avant la séance** en haut du chapitre et la rubrique **🏠** du chapitre précédent.
@@ -104,7 +107,7 @@ Et tout votre travail est rangé dans **un seul dépôt GitHub**, `datacafe-snow
 ```text
 datacafe-snowflake/
 ├── data/        ← les fichiers de DataCafé (ventes, régions, produits, avis)
-├── sql/         ← un script SQL par chapitre (01_..., 02_..., 03_...)
+├── sql/         ← un script SQL par chapitre (00_..., 05_..., 06_..., 07_..., 08_...)
 ├── docs/        ← les schémas d'architecture et de modélisation
 ├── streamlit/   ← les applis Streamlit
 ├── airbnb_dbt/  ← (chapitre 6, défi) projet dbt-snowflake

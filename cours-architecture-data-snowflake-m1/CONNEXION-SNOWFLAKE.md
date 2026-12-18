@@ -4,11 +4,11 @@
 >
 > Léa vous tend un trousseau : *« Dans Snowsight, vous vous connectez avec votre mot de passe **et** votre téléphone. Mais dbt ou votre appli Streamlit ne peuvent pas sortir votre téléphone de votre poche à chaque requête ! Pour eux, on fabrique une **paire de clés**. On le fait une bonne fois pour toutes, et tout le cours s'en servira. »*
 
-Ce guide est **commun à tout le cours**. La **partie A** (MFA) se fait **avec le professeur, avant ou au début de la séance du [chapitre 3](3.SNOWFLAKE.md)**, à la création de votre compte. La **partie B** (paire de clés) est un **guide de référence** à suivre à votre rythme pour les défis 🔴 des chapitres 6 et 8.
+Ce guide est **commun à tout le cours**. La **partie A** (MFA) se fait **chez vous, avant la séance du [chapitre 3](3.SNOWFLAKE.md)**, à la création de votre compte ; le professeur dépanne en début de séance. La **partie B** (paire de clés) est un **guide de référence** à suivre à votre rythme pour les défis 🔴 des chapitres 6 et 8.
 
 | Partie | Quand ? | Pour qui ? |
 |---|---|---|
-| **A. La double authentification (MFA)** | 🟢 Avant ou au début de la séance du [chapitre 3](3.SNOWFLAKE.md), avec le professeur | Tout le monde |
+| **A. La double authentification (MFA)** | 🟢 Chez vous, avant la séance du [chapitre 3](3.SNOWFLAKE.md) ; le professeur dépanne en début de séance | Tout le monde |
 | **B. La paire de clés** | 🔴 Avant le défi dbt du [chapitre 6](../cours-architecture-data-snowflake-m2/6.MEDAILLON.md) ou le défi Streamlit local du [chapitre 8](../cours-architecture-data-snowflake-m2/8.DATAOPS.md) | Celles et ceux qui connectent un outil **de leur ordinateur** à Snowflake |
 
 > [!TIP]
@@ -31,7 +31,7 @@ Snowflake impose désormais la **MFA** (*Multi-Factor Authentication*, double au
 
 ## A. 🟢 La double authentification (MFA)
 
-Le professeur fait cette étape avec la classe, en direct. À votre première connexion à Snowsight, Snowflake vous demande d'enregistrer un **deuxième facteur**. Si ce n'est pas le cas, allez dans le menu de votre profil (en bas à gauche) puis **Settings › Authentication** (le nom peut varier) pour l'ajouter.
+Cette étape se fait chez vous, avant la séance du [chapitre 3](3.SNOWFLAKE.md) ; le professeur dépanne en début de séance. À votre première connexion à Snowsight, Snowflake vous demande d'enregistrer un **deuxième facteur**. Si ce n'est pas le cas, allez dans le menu de votre profil (en bas à gauche) puis **Settings › Authentication** (le nom peut varier) pour l'ajouter.
 
 1. Installez sur votre téléphone une **application d'authentification** : Google Authenticator, Microsoft Authenticator ou Duo Mobile (gratuites). Snowflake accepte aussi les **clés d'accès** (*passkeys*) de votre ordinateur ou de votre téléphone. 💡 Idéalement, installez-la **avant** la séance.
 2. Suivez l'assistant de Snowsight : il affiche un **QR code**, que vous scannez avec l'application.
@@ -136,7 +136,7 @@ Vous le retrouvez aussi dans le menu de votre profil, rubrique « Connect a tool
 
 ### Étape 5 : tester la connexion depuis votre ordinateur
 
-Dans votre dépôt `datacafe-snowflake`, environnement `stenv` activé (comme au [chapitre 5 du cours 1](../cours-devops-git/5.STREAMLIT.md)) :
+Dans votre dépôt `datacafe-snowflake`, environnement `.venv` activé (comme au [chapitre 5 du cours 1](../cours-devops-git/5.STREAMLIT.md)) :
 
 ```bash
 pip install snowflake-connector-python
@@ -176,7 +176,7 @@ Ce fichier ne contient **aucun secret** (seulement le **chemin** vers la clé, q
 - **`JWT token is invalid`** → la clé publique a été mal copiée (lignes `BEGIN`/`END` incluses, morceau manquant, espace en trop), ou le `user` est faux. Refaites l'étape 3 et comparez les empreintes.
 - **`Could not deserialize key data` ou `No such file or directory`** → le chemin vers `rsa_key.p8` est faux. Vérifiez avec `ls ~/.snowflake` dans Git Bash ou le Terminal.
 - **`404 Not Found` ou `Could not connect to Snowflake backend`** → l'identifiant de compte est mal écrit : `ORGANISATION-COMPTE` avec un tiret, **sans** `https://` ni `.snowflakecomputing.com`.
-- **`No module named 'snowflake'`** → l'environnement `stenv` n'est pas activé : il doit y avoir `(stenv)` au début de votre ligne de commande.
+- **`No module named 'snowflake'`** → l'environnement `.venv` n'est pas activé : il doit y avoir `(.venv)` au début de votre ligne de commande.
 - **On vous demande quand même un code MFA** → le programme essaie de se connecter par mot de passe : vérifiez que `authenticator="SNOWFLAKE_JWT"` est bien présent.
 </details>
 

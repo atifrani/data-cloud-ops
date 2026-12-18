@@ -4,11 +4,11 @@
 >
 > Léa vous tend un trousseau : *« Dans Snowsight, vous vous connectez avec votre mot de passe **et** votre téléphone. Mais dbt ou votre appli Streamlit ne peuvent pas sortir votre téléphone de votre poche à chaque requête ! Pour eux, on fabrique une **paire de clés**. On le fait une bonne fois pour toutes, et tout le cours s'en servira. »*
 
-Ce guide est **commun à tout le cours**. La **partie A** (MFA) se fait **avec le professeur, avant ou au début de la séance du [chapitre 3](../cours-architecture-data-snowflake-m1/3.SNOWFLAKE.md)**, à la création de votre compte. La **partie B** (paire de clés) est un **guide de référence** à suivre à votre rythme pour les défis 🔴 des chapitres 6 et 8.
+Ce guide est **commun à tout le cours**. La **partie A** (MFA) se fait **avant le [chapitre 0](0.REMISE-A-NIVEAU.md)**, à la création de votre compte. La **partie B** (paire de clés) est un **guide de référence** à suivre à votre rythme pour les défis 🔴 des chapitres 6 et 8.
 
 | Partie | Quand ? | Pour qui ? |
 |---|---|---|
-| **A. La double authentification (MFA)** | 🟢 Avant ou au début de la séance du [chapitre 3](../cours-architecture-data-snowflake-m1/3.SNOWFLAKE.md), avec le professeur | Tout le monde |
+| **A. La double authentification (MFA)** | 🟢 Avant le [chapitre 0](0.REMISE-A-NIVEAU.md), à la création du compte | Tout le monde |
 | **B. La paire de clés** | 🔴 Avant le défi dbt du [chapitre 6](6.MEDAILLON.md) ou le défi Streamlit local du [chapitre 8](8.DATAOPS.md) | Celles et ceux qui connectent un outil **de leur ordinateur** à Snowflake |
 
 > [!TIP]
@@ -111,9 +111,9 @@ USE ROLE ACCOUNTADMIN;
 
 SELECT CURRENT_USER();      -- votre nom d'utilisateur, à utiliser juste en dessous
 
-ALTER USER TON_UTILISATEUR SET RSA_PUBLIC_KEY = 'MIIBIjANBgkqh...collez ici toute la clé...';
+ALTER USER <VOTRE_UTILISATEUR> SET RSA_PUBLIC_KEY = 'MIIBIjANBgkqh...collez ici toute la clé...';
 
-DESC USER TON_UTILISATEUR;  -- la ligne RSA_PUBLIC_KEY_FP affiche maintenant SHA256:...
+DESC USER <VOTRE_UTILISATEUR>;  -- la ligne RSA_PUBLIC_KEY_FP affiche maintenant SHA256:...
 ```
 
 🟡 **Vérifier que c'est bien la bonne clé.** Dans votre terminal, calculez l'empreinte de votre clé publique :
@@ -150,7 +150,7 @@ import snowflake.connector
 
 conn = snowflake.connector.connect(
     account="ORGANISATION-COMPTE",          # l'identifiant de l'étape 4
-    user="TON_UTILISATEUR",
+    user="<VOTRE_UTILISATEUR>",
     authenticator="SNOWFLAKE_JWT",          # = connexion par paire de clés
     private_key_file=os.path.expanduser("~/.snowflake/rsa_key.p8"),
     warehouse="DATACAFE_WH",
@@ -184,7 +184,7 @@ Ce fichier ne contient **aucun secret** (seulement le **chemin** vers la clé, q
 
 ## Le videur : vérifier le `.gitignore` 🛡️
 
-Depuis le chapitre 1, votre `.gitignore` contient ces lignes. Vérifiez qu'elles y sont toujours :
+Depuis le chapitre 0, votre `.gitignore` contient ces lignes. Vérifiez qu'elles y sont toujours :
 
 ```text
 *.p8

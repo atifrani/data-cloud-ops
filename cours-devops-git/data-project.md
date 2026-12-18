@@ -3,13 +3,14 @@
 ## Contexte
 
 Airbnb souhaite mettre en place une plateforme analytique permettant :
-Vous pouvez vous référez au [lab02](https://github.com/atifrani/MyStepUp/blob/main/architecture_data/lab02.md)
 
 * d'analyser les logements ;
 * d'analyser les hôtes ;
 * d'analyser les avis clients ;
 * d'étudier l'impact des nuits de pleine lune sur les avis ;
 * de mettre à disposition des indicateurs via une application Streamlit.
+
+Vous pouvez vous référer au [lab02](https://github.com/atifrani/MyStepUp/blob/main/architecture_data/lab02.md).
 
 L'entreprise a décidé d'utiliser :
 
@@ -20,40 +21,26 @@ L'entreprise a décidé d'utiliser :
 
 ## Architecture cible:
 
+```text
                      GitHub
-
                         │
-
                         ▼
-
                 dbt Project
-
                         │
-
       ┌─────────────────┼─────────────────┐
-
       ▼                 ▼                 ▼
-
    Bronze            Silver             Gold
-
       ▼                 ▼                 ▼
-
    DuckDB         Data Quality      Data Products
-
                         │
-
                         ▼
-
                   Streamlit
-
                         │
-
                         ▼
-
                 Business Users
+```
 
-
-Le jeux de données est disponible ici:
+Le jeu de données est disponible ici:
 
 ├── [hosts.csv](https://logbrain-datasets.s3.eu-west-1.amazonaws.com/airbnb/hosts.csv)  
 ├── [reviews.csv](https://logbrain-datasets.s3.eu-west-1.amazonaws.com/airbnb/reviews.csv)   
@@ -81,9 +68,9 @@ Le projet doit être réalisé en binôme, avec une répartition équitable des 
   * Utilisez des branches pour le développement et des pull requests pour les intégrations.
   * Maintenez un historique de commits clair et descriptif.
 
-2. Pipelines DBT
-    * Modules SQL
-    * Modules Test
+2. Pipelines dbt
+    * Modèles SQL
+    * Tests
     * Documentation
 
 3. Application Streamlit
@@ -93,7 +80,7 @@ Le projet doit être réalisé en binôme, avec une répartition équitable des 
 
 4. Intégration de DuckDB
 
-  * Stockage des données téléversées dans une base DuckDB.
+  * Stockage des données chargées dans une base DuckDB.
   
 5. Documentation
    * Fichier README.md incluant :
@@ -116,8 +103,8 @@ Le projet doit être réalisé en binôme, avec une répartition équitable des 
 
 2. Développement
    * Mise en place du dépôt Git.
-   * Intégration de DuckDB et écriture des Modules DBT.
-   * Création des quatre visualisations des indicateurs.
+   * Intégration de DuckDB et écriture des modèles dbt.
+   * Création des visualisations des indicateurs.
 
 3. Documentation et soumission
   * Finalisation du fichier README.md.
