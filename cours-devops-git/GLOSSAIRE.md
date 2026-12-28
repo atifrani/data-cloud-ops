@@ -50,7 +50,7 @@
 | **`JOIN`** (ch. 6) | Clause SQL qui croise deux tables grâce à une colonne commune (ici `region`). L'équivalent de la RECHERCHEV d'Excel. `LEFT JOIN` garde aussi les lignes sans correspondance. |
 | **Kanban** (ch. 1) | Tableau de suivi des tâches en colonnes : « À faire / En cours / Fait ». |
 | **Lean** (ch. 1) | Principe venu de Toyota : produire sans gaspillage, par petits lots, en s'améliorant en continu. |
-| **Lineage** / graphe (ch. 7) | Le schéma qui montre d'où vient chaque table : des fichiers bruts jusqu'aux indicateurs. dbt le dessine tout seul grâce à `ref()`. |
+| **Lineage** / graphe (ch. 7) | Le schéma qui montre d'où vient chaque table : des tables bronze jusqu'aux indicateurs. dbt le dessine tout seul grâce à `ref()`. |
 | **Lot** / *batch* (ch. 1) | L'ensemble des changements mis en ligne en une seule fois. Plus le lot est petit, plus la livraison est sûre. |
 | **`main`** / **`master`** (ch. 3) | Le nom de la branche principale d'un dépôt (`master` est l'ancien nom). |
 | **Markdown** (ch. 2) | Format de texte simple pour écrire des documents mis en forme (`# titre`, `**gras**`...). Les fichiers ont l'extension `.md`. |

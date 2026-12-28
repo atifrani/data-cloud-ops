@@ -134,4 +134,4 @@ flowchart LR
 | Reconstruire un modèle et tout ce qui en dépend | `dbt run --select stg_ventes+` |
 | La documentation et le graphe | `dbt docs generate` puis `dbt docs serve` (Ctrl+C pour arrêter) |
 
-> 📌 **Ce qu'on ne versionne jamais :** `.venv/`, les bases `*.duckdb`, et les dossiers générés par dbt (`transform/target/`, `transform/logs/`). Ils se recréent à partir du code.
+> 📌 **Ce qu'on ne versionne jamais :** `.venv/`, les bases `*.duckdb`, et les dossiers générés par dbt (`target/`, `logs/`). Ils se recréent à partir du code.
