@@ -20,10 +20,10 @@ La théorie tient dans des encadrés **🎤 L'essentiel** courts, placés juste 
 
 | Chapitre | Mission | Ce que vous ajoutez au projet | Version | Étape DevOps |
 |---|---|---|---|---|
-| **1 · DevOps** | Comprendre la panne de lancement du site et proposer un plan DevOps | Aucun fichier : un **post-mortem** et un **tableau Kanban** papier, qui deviendront des fichiers au chapitre 2 | | 📋 Plan |
+| **1 · DevOps** | Comprendre la panne de lancement du site et proposer un plan DevOps | Aucun fichier : un **post-mortem** et un **tableau Kanban** papier, repris au chapitre 2 (post-mortem) et au chapitre 4 (Kanban) | | 📋 Plan |
 | **2 · VS Code** | Installer son poste et créer le projet | Le dossier `datacafe/` avec `README.md`, `data/ventes.csv`, `docs/presentation.md` et `docs/post-mortem.md` | | ⌨️ Code |
 | **3 · Git** | Ne plus jamais perdre une version | `git init` dans `datacafe/`, les premiers commits, un sabotage annulé par `git revert`, le **journal des versions** du README | `v0.1` → `v0.3` | ⌨️ Code, 📦 Release |
-| **4 · GitHub** | Travailler en équipe sans s'écraser | Votre `datacafe` en ligne, `docs/indicateurs.md` (par branche et PR), et le dépôt d'équipe **`datacafe-equipe`** (fiches, PR, tickets, Kanban, release) | `v0.4` | ⌨️ Code, 📋 Plan, 📦 Release |
+| **4 · GitHub** | Travailler en équipe sans s'écraser | Votre `datacafe` en ligne, `docs/indicateurs.md` (préparé sur une branche), et le dépôt d'équipe **`datacafe-equipe`** (fiches, PR, tickets, Kanban, release) | `v0.4` | ⌨️ Code, 📋 Plan, 📦 Release |
 | **5 · Streamlit** | Montrer les ventes à la direction | `.venv/`, `requirements.txt`, `.gitignore`, et `app/app.py` (le tableau de bord filtrable) | `v0.5` | 🧱 Build, 🚀 Deploy |
 | **6 · DuckDB** | Répondre aux questions du directeur en SQL | `sql/` (une requête par question), `data/boutiques.csv`, `docs/rapport-directeur.md`, et l'appli qui calcule en SQL | `v0.6` | ⌨️ Code, 🧪 Test |
 | **7 · dbt** | Fiabiliser les chiffres | `data/ventes_semaine2.csv` (tel que reçu), `transform/` : le projet dbt (bronze, silver, gold, 8 tests), et l'appli branchée sur la base construite par dbt | **`v1.0`** | 🧪 Test, 📦 Release |
@@ -60,7 +60,7 @@ Chaque version est une **étiquette Git** (`git tag`), notée dans le tableau «
 │       ├── profiles.yml
 │       ├── models/bronze/      # brz_ventes.sql, brz_boutiques.sql
 │       ├── models/silver/      # stg_ventes.sql, silver.yml
-│       ├── models/gold/        # ca_par_region.sql, objectifs_semaine.sql
+│       ├── models/gold/        # ca_par_region.sql, objectifs_semaine.sql, ventes_detail.sql
 │       └── tests/              # quantite_positive.sql, pas_de_doublon.sql
 └── datacafe-equipe/            # chapitre 4 : le dépôt de votre équipe (clone)
 ```
@@ -91,6 +91,8 @@ Les mêmes chiffres reviennent de chapitre en chapitre : si vous les retrouvez, 
 | **Après le chapitre 7** (2 semaines, nettoyées) | 29 ventes · 767 tasses · **2 246,50 €** ; semaine 2 : Paris ❌ 536,50 € · Lyon ✅ 449,40 € · Marseille ❌ 147,20 € |
 
 ## Les personnages
+
+En plus de leur métier, Tom, Sofia et Karim suivent chacun une boutique (Paris, Lyon et Marseille) : ils en sont les **responsables** dans `data/boutiques.csv`, à partir du chapitre 6.
 
 | Personnage | Rôle chez DataCafé | Ce que vous attendez de lui ou d'elle |
 |---|---|---|

@@ -31,7 +31,7 @@
 | **Dépôt distant** / *remote* (ch. 4) | Une copie du dépôt hébergée ailleurs, par exemple sur GitHub. Son surnom habituel est `origin`. |
 | **DevOps** (ch. 1) | Culture et ensemble de pratiques qui rapprochent les développeurs (DEV) et les opérationnels (OPS) pour livrer plus vite et plus sûrement. |
 | **Dictionnaire de données** (ch. 2) | Tableau qui décrit chaque colonne d'un jeu de données : son nom, sa signification, un exemple. On le met dans le `README.md`. |
-| **DORA** (ch. 1) | Programme de recherche qui mesure la performance DevOps avec 4 indicateurs : fréquence de déploiement, délai de mise en production, taux d'échec, temps de restauration. |
+| **DORA** (ch. 1) | Programme de recherche qui mesure la performance DevOps avec 4 indicateurs : fréquence de déploiement, délai entre un changement de code et sa mise en production, taux d'échec, temps de restauration. |
 | **DuckDB** (ch. 6) | Moteur de base de données gratuit, sans serveur, conçu pour l'analyse. Il lit directement les fichiers CSV. 🦆 |
 | **EDI** / *IDE* (ch. 2) | Environnement de Développement Intégré : logiciel qui regroupe tous les outils du développeur (éditeur, compilateur, débogueur...). Exemple : VS Code. |
 | **Environnement virtuel** (ch. 5) | Un dossier (`.venv/`) qui contient une installation de Python propre au projet, avec ses paquets. On ne le versionne pas : `requirements.txt` permet de le recréer. |
