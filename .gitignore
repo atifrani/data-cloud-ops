@@ -2,3 +2,9 @@
 enseignant/
 __pycache__/
 .DS_Store
+
+# Projets d'évaluation : dans cours-contenus (privé) seulement
+exercice_evaluation.md
+data-project.md
+PROJET-M1.md
+PROJET-LINKEDIN.md

@@ -44,7 +44,7 @@ flowchart LR
     C1["🧭 1. Données & BI<br/>Comprendre"] --> C2["⭐ 2. Modélisation<br/>Concevoir"]
     C2 --> C3["❄️ 3. Snowflake<br/>Migrer"]
     C3 --> C4["🚲 4. Citi Bike<br/>Charger en masse"]
-    C4 --> P["🏆 Projet M1<br/>LinkedIn, l'entrepôt"]
+    C4 --> P["🏆 Projet<br/>d'évaluation"]
     P -. "en M2" .-> M2["⏱️ Partie 2<br/>Industrialiser"]
 ```
 
@@ -67,9 +67,7 @@ flowchart LR
 - 🔐 [**Se connecter à Snowflake en toute sécurité**](CONNEXION-SNOWFLAKE.md) : la double authentification (MFA) et la paire de clés, une fois pour toutes ;
 - 📋 [**L'antisèche Git**](../cours-devops-git/MEMO-GIT.md) du cours 1, toujours utile.
 
-**Le projet d'évaluation :**
-
-- 🏆 [Projet en binôme : l'entrepôt des offres d'emploi LinkedIn dans Snowflake](PROJET-M1.md)
+**Le projet d'évaluation :** vous découvrirez l'énoncé le jour de l'évaluation.
 
 ---
 
@@ -159,7 +157,7 @@ Les supports de cours servent de **trace écrite** : vous y retrouvez les points
 
 ### Le jeu des équipes 🏆
 
-Dès le chapitre 1, la classe est répartie en **équipes de 4**. Tout au long du cours, les équipes marquent des points lors des quiz et des défis d'équipe. Le tableau des scores est tenu par le professeur, et les badges de chapitre sont remis en fin de séance. Ces points ne comptent pas dans la note : celle-ci vient du [projet M1](PROJET-M1.md).
+Dès le chapitre 1, la classe est répartie en **équipes de 4**. Tout au long du cours, les équipes marquent des points lors des quiz et des défis d'équipe. Le tableau des scores est tenu par le professeur, et les badges de chapitre sont remis en fin de séance. Ces points ne comptent pas dans la note : celle-ci vient du projet d'évaluation.
 
 ---
 

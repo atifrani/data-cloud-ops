@@ -49,10 +49,7 @@ flowchart LR
 - 📋 [**L'antisèche Git**](MEMO-GIT.md) : toutes les commandes du cours sur une page ;
 - 📖 [**Le glossaire**](GLOSSAIRE.md) : tous les mots techniques expliqués simplement.
 
-**Les projets d'évaluation :**
-
-- 🏆 [Projet de groupe : application web interactive avec Git, Streamlit et DuckDB](exercice_evaluation.md)
-- 🏆 [Projet : Airbnb Analytics Platform avec DuckDB, dbt et Streamlit](data-project.md)
+**Les projets d'évaluation :** vous découvrirez les énoncés le jour de l'évaluation.
 
 ---
 

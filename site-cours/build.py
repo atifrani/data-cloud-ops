@@ -45,11 +45,10 @@ ANNEXES = {
     "MEMO-SNOWFLAKE": ("📋", "Antisèche Snowflake"),
     "GLOSSAIRE": ("📖", "Glossaire"),
     "CONNEXION-SNOWFLAKE": ("🔐", "Se connecter à Snowflake"),
-    "exercice_evaluation": ("🏆", "Projet Streamlit + DuckDB"),
-    "data-project": ("🏆", "Projet Airbnb Analytics"),
-    "PROJET-M1": ("🏆", "Projet M1"),
-    "PROJET-LINKEDIN": ("🏆", "Projet LinkedIn"),
 }
+
+# Projets d'évaluation : jamais publiés, même si le fichier est encore sur le PC
+NON_PUBLIES = {"exercice_evaluation", "data-project", "PROJET-M1", "PROJET-LINKEDIN"}
 
 LIEN = re.compile(r"(!?)\[([^\]]*)\]\(([^)\s]+)(\s+\"[^\"]*\")?\)")
 
@@ -117,6 +116,8 @@ def main():
             dest = CONTENU / c["dossier"]
             for f in sorted(src.glob("*.md")):
                 nom = f.stem
+                if nom in NON_PUBLIES:
+                    continue
                 md = f.read_text(encoding="utf-8")
                 if nom == "README":
                     md = retire_section_enseignant(md)

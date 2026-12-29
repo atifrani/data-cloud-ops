@@ -51,7 +51,7 @@ Aucune connaissance en informatique n'est nécessaire pour commencer.
 | [6 · Interroger les ventes en SQL avec DuckDB](cours-devops-git/6.DUCKDB.md) | Les questions du directeur en SQL, l'enquête dans `sql/`, l'appli branchée sur DuckDB, `v0.6` | 2h30 |
 | [7 · Fiabiliser les chiffres avec dbt](cours-devops-git/7.DBT.md) | Pipeline bronze / silver / gold testé, appli branchée sur dbt, `v1.0` | 2h30 |
 
-📋 [Antisèche Git](cours-devops-git/MEMO-GIT.md) · 📖 [Glossaire](cours-devops-git/GLOSSAIRE.md) · 🏆 Projets d'évaluation : [application Streamlit + DuckDB](cours-devops-git/exercice_evaluation.md) et [Airbnb Analytics Platform](cours-devops-git/data-project.md)
+📋 [Antisèche Git](cours-devops-git/MEMO-GIT.md) · 📖 [Glossaire](cours-devops-git/GLOSSAIRE.md)
 
 ---
 
@@ -68,7 +68,7 @@ La suite du cours DevOps : DataCafé a grandi, et ses données partent dans le c
 | [3 · Premiers pas dans Snowflake](cours-architecture-data-snowflake-m1/3.SNOWFLAKE.md) | Architecture de Snowflake, entrepôts virtuels, crédits, données JSON | 4h |
 | [4 · Charger et analyser des données massives](cours-architecture-data-snowflake-m1/4.CITIBIKE.md) | Stages S3, `COPY INTO`, cache, clonage, Time Travel sur les données Citi Bike | 4h |
 
-📋 [Antisèche Snowflake](cours-architecture-data-snowflake-m1/MEMO-SNOWFLAKE.md) · 📖 [Glossaire](cours-architecture-data-snowflake-m1/GLOSSAIRE.md) · 🔐 [Se connecter à Snowflake](cours-architecture-data-snowflake-m1/CONNEXION-SNOWFLAKE.md) · 🏆 [Projet M1 : l'entrepôt LinkedIn](cours-architecture-data-snowflake-m1/PROJET-M1.md)
+📋 [Antisèche Snowflake](cours-architecture-data-snowflake-m1/MEMO-SNOWFLAKE.md) · 📖 [Glossaire](cours-architecture-data-snowflake-m1/GLOSSAIRE.md) · 🔐 [Se connecter à Snowflake](cours-architecture-data-snowflake-m1/CONNEXION-SNOWFLAKE.md)
 
 ### Partie 2 (M2) · Industrialiser la donnée
 
@@ -80,7 +80,7 @@ La suite du cours DevOps : DataCafé a grandi, et ses données partent dans le c
 | [7 · L'IA au service des données](cours-architecture-data-snowflake-m2/7.CORTEX-IA.md) | Snowflake Cortex : traduction, sentiment, résumé, questions-réponses | 3h |
 | [8 · La boucle DevOps de la donnée](cours-architecture-data-snowflake-m2/8.DATAOPS.md) | Environnements DEV et PROD, Snowflake branché sur GitHub, rôles et droits | 3h30 |
 
-📋 [Antisèche Snowflake](cours-architecture-data-snowflake-m2/MEMO-SNOWFLAKE.md) · 📖 [Glossaire](cours-architecture-data-snowflake-m2/GLOSSAIRE.md) · 🔐 [Se connecter à Snowflake](cours-architecture-data-snowflake-m2/CONNEXION-SNOWFLAKE.md) · 🏆 [Projet LinkedIn](cours-architecture-data-snowflake-m2/PROJET-LINKEDIN.md)
+📋 [Antisèche Snowflake](cours-architecture-data-snowflake-m2/MEMO-SNOWFLAKE.md) · 📖 [Glossaire](cours-architecture-data-snowflake-m2/GLOSSAIRE.md) · 🔐 [Se connecter à Snowflake](cours-architecture-data-snowflake-m2/CONNEXION-SNOWFLAKE.md)
 
 > [!WARNING]
 > Snowflake est payant à l'usage. Lisez la section **💳 Snowflake et les crédits** du [README de la Partie 1](cours-architecture-data-snowflake-m1/README.md) avant le chapitre 3, ou celui de la [Partie 2](cours-architecture-data-snowflake-m2/README.md) avant le chapitre 0.
@@ -109,12 +109,12 @@ La suite du cours DevOps : DataCafé a grandi, et ses données partent dans le c
 │   └── images/
 ├── cours-architecture-data-snowflake-m1/  ← saison 2, partie 1 (M1)
 │   ├── README.md
-│   ├── 1.DONNEES-BI.md ... 4.CITIBIKE.md, PROJET-M1.md
+│   ├── 1.DONNEES-BI.md ... 4.CITIBIKE.md
 │   ├── MEMO-SNOWFLAKE.md, GLOSSAIRE.md, CONNEXION-SNOWFLAKE.md
 │   └── images/
 ├── cours-architecture-data-snowflake-m2/  ← saison 2, partie 2 (M2)
 │   ├── README.md
-│   ├── 0.REMISE-A-NIVEAU.md, 5.PIPELINES.md ... 8.DATAOPS.md, PROJET-LINKEDIN.md
+│   ├── 0.REMISE-A-NIVEAU.md, 5.PIPELINES.md ... 8.DATAOPS.md
 │   ├── rattrapage/                        ← script et données du chapitre 0
 │   ├── MEMO-SNOWFLAKE.md, GLOSSAIRE.md, CONNEXION-SNOWFLAKE.md
 │   └── images/

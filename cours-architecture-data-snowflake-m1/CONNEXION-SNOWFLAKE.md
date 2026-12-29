@@ -211,7 +211,7 @@ ne doit montrer **ni** `rsa_key.p8`, **ni** `secrets.toml`.
 |---|---|---|
 | [6 · Défi dbt-snowflake](../cours-architecture-data-snowflake-m2/6.MEDAILLON.md) | dbt | `profiles.yml`, avec `private_key_path`, et le chemin passé par une variable d'environnement |
 | [8 · Défi Streamlit local](../cours-architecture-data-snowflake-m2/8.DATAOPS.md) | Streamlit | `.streamlit/secrets.toml`, avec `authenticator = "SNOWFLAKE_JWT"` et `private_key_file` |
-| [Projet LinkedIn](../cours-architecture-data-snowflake-m2/PROJET-LINKEDIN.md) | dbt (défi) | comme au chapitre 6 |
+| Projet d'évaluation | dbt (défi) | comme au chapitre 6 |
 
 ---
 

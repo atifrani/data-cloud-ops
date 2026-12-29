@@ -48,7 +48,7 @@ flowchart LR
     C5 --> C6["🥇 6. Médaillon<br/>Fiabiliser"]
     C6 --> C7["🤖 7. Cortex IA<br/>Enrichir"]
     C7 --> C8["♾️ 8. DataOps<br/>Industrialiser"]
-    C8 --> P["🏆 Projet<br/>LinkedIn"]
+    C8 --> P["🏆 Projet<br/>d'évaluation"]
 ```
 
 **15 heures** au total : 1h + 3h30 + 4h + 3h + 3h30 (plus 15 min de pause au chapitre 8 si ses deux séances ont lieu le même jour). Les chapitres gardent leur numéro de la saison 2 complète (5 à 8), pour que les deux classes parlent du même « chapitre 5 ».
@@ -71,9 +71,7 @@ flowchart LR
 - 🔐 [**Se connecter à Snowflake en toute sécurité**](CONNEXION-SNOWFLAKE.md) : la double authentification (MFA) et la paire de clés, une fois pour toutes ;
 - 📋 [**L'antisèche Git**](../cours-devops-git/MEMO-GIT.md) du cours 1, toujours utile.
 
-**Le projet d'évaluation :**
-
-- 🏆 [Projet en binôme : analyse des offres d'emploi LinkedIn avec Snowflake et Streamlit](PROJET-LINKEDIN.md)
+**Le projet d'évaluation :** vous découvrirez l'énoncé le jour de l'évaluation.
 
 ---
 
@@ -163,7 +161,7 @@ Les supports de cours servent de **trace écrite** : vous y retrouvez les points
 
 ### Le jeu des équipes 🏆
 
-Dès le chapitre 0, la classe est répartie en **équipes de 4**. Tout au long du cours, les équipes marquent des points lors des quiz et des défis d'équipe. Le tableau des scores est tenu par le professeur, et les badges de chapitre sont remis en fin de séance. Ces points ne comptent pas dans la note : celle-ci vient du [projet LinkedIn](PROJET-LINKEDIN.md).
+Dès le chapitre 0, la classe est répartie en **équipes de 4**. Tout au long du cours, les équipes marquent des points lors des quiz et des défis d'équipe. Le tableau des scores est tenu par le professeur, et les badges de chapitre sont remis en fin de séance. Ces points ne comptent pas dans la note : celle-ci vient du projet d'évaluation.
 
 ---
 
